@@ -1,4 +1,4 @@
 def plus(a, b):
   return a + b
 
-print(1 + 2)
+print(plus(1, 2))
